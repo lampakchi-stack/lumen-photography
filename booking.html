@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Booking — Lumen Photography</title>
+  <meta name="description" content="Schedule a consultation for your photography session.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="logo" href="index.html">Lumen Photography</a>
+      <nav class="nav-desktop" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="portfolio.html">Selected Work</a>
+          <a href="about.html">About</a>
+          <a href="booking.html" aria-current="page">Booking</a>
+          <a href="contact.html">Contact</a>
+      </nav>
+      <a class="btn btn-primary nav-cta" href="booking.html">Book a Consultation</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <span class="menu-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+    <nav class="mobile-nav container" id="mobile-menu" aria-label="Mobile primary">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Selected Work</a>
+        <a href="about.html">About</a>
+        <a href="booking.html" aria-current="page">Booking</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn btn-primary" href="booking.html">Book a Consultation</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="page-hero container page-hero--split">
+      <div>
+        <h1 class="display">Schedule Your Session</h1>
+        <p class="body-lg lead">We manage availability through Google Calendar so you always see current open times.</p>
+        <p class="lead">Choose a service, then open the scheduling page to pick a time. Confirmation is handled by Google Calendar after you submit your details there—this website does not show a local “booking confirmed” message.</p>
+        <div class="hero-actions">
+          <button
+            class="btn btn-primary btn-external"
+            type="button"
+            data-calendar-link
+            aria-label="View Available Times (opens Google Calendar scheduling in a new tab)"
+          >
+            <span data-calendar-label>View Available Times</span>
+            <span class="external-indicator" aria-hidden="true">↗</span>
+          </button>
+          <a class="btn btn-ghost" href="contact.html">Contact Us</a>
+        </div>
+        <p class="caption calendar-disclosure">Scheduling is securely completed through Google Calendar.</p>
+      </div>
+      <div><img src="assets/images/booking-page-hero.jpg" alt="Minimal desk with notebook and ceramic vase" width="1376" height="768" fetchpriority="high"></div>
+    </section>
+
+    <section class="section container" aria-labelledby="booking-flow">
+      <h2 class="headline-lg" id="booking-flow">How scheduling works</h2>
+      <p class="lead">A clear five-step flow from service choice to Google confirmation.</p>
+      <div class="steps cols-3" style="margin-top:2rem">
+        <article class="card"><div class="step-num">01</div><h2 class="subheading">Choose a photography service</h2><p>Review our offerings and decide which session type best fits your needs. Selecting a service here does not send details into Google Calendar automatically.</p><a class="text-link" href="services.html">View Services</a></article>
+        <article class="card"><div class="step-num">02</div><h2 class="subheading">Open Google Calendar</h2><p>Use <strong>View Available Times</strong> to open our public Google Calendar Appointment Schedule in a new tab.</p></article>
+        <article class="card"><div class="step-num">03</div><h2 class="subheading">Select a date and time</h2><p>Browse available slots on Google Calendar and choose a date and time that works for you.</p></article>
+      </div>
+      <div class="steps cols-3" style="margin-top:1.5rem">
+        <article class="card"><div class="step-num">04</div><h2 class="subheading">Enter your details</h2><p>Complete the required contact fields on the Google Calendar booking page.</p></article>
+        <article class="card"><div class="step-num">05</div><h2 class="subheading">Receive confirmation from Google</h2><p>Google Calendar sends your confirmation and next steps. This site does not display a booking confirmation.</p></article>
+        <article class="card"><div class="step-num">?</div><h2 class="subheading">Need help first?</h2><p>Questions before you schedule? Reach out and we will help you prepare.</p><a class="text-link" href="contact.html">Contact Us</a></article>
+      </div>
+    </section>
+
+    <section class="section container split-2">
+      <div>
+        <h2 class="headline-lg mt-0">Preparation &amp; Policies</h2>
+        <article class="card" style="margin-bottom:1rem">
+          <h3 class="subheading mt-0">Preparation Guide</h3>
+          <p>To make the most of our consultation, we recommend reviewing your brand assets and having a clear idea of your visual goals. We will send a brief questionnaire upon booking to help us prepare.</p>
+        </article>
+        <article class="card">
+          <h3 class="subheading mt-0">Rescheduling &amp; Cancellations</h3>
+          <p>You can reschedule your appointment through the Google Calendar invite up to 48 hours before the scheduled time. Cancellations within 48 hours may be subject to a fee.</p>
+        </article>
+      </div>
+      <div><img style="border-radius:20px;width:100%;aspect-ratio:4/3" src="assets/images/consultation-scene.jpg" alt="Hands and shoulders at a sunlit consultation table" width="1200" height="900" loading="lazy"></div>
+    </section>
+
+    <section class="section container" style="max-width:48rem" aria-labelledby="booking-faq">
+      <h2 class="headline-lg" id="booking-faq">Frequently Asked Questions</h2>
+      <div class="faq">
+        <details><summary>Do you offer virtual consultations?</summary><p>Yes, all initial consultations are held via Google Meet. A link will be included in your calendar invitation when you book.</p></details>
+        <details><summary>How far in advance should I book?</summary><p>We recommend booking your consultation at least 2–3 weeks before your desired shoot date.</p></details>
+        <details><summary>Is there a fee for the initial consultation?</summary><p>The initial 30-minute discovery call is complimentary.</p></details>
+        <details><summary>What if none of the available times work for me?</summary><p>If you cannot find a suitable time, please reach out via our <a href="contact.html">contact page</a>.</p></details>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-box">
+        <h2 class="headline-md mt-0">Need to discuss a custom project before booking?</h2>
+        <a class="btn btn-primary" href="contact.html">Get in Touch</a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">Lumen Photography</div>
+      <p class="caption mb-0">© 2024 Lumen Photography. Images in this demonstration portfolio were generated using AI.</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Selected Work</a>
+        <a href="about.html">About</a>
+        <a href="booking.html">Booking</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="js/main.js?v=3" defer></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Lumen Photography</title>
+  <meta name="description" content="Get in touch about your upcoming project or event.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="logo" href="index.html">Lumen Photography</a>
+      <nav class="nav-desktop" aria-label="Primary">
+          <a href="index.html">Home</a>
+          <a href="services.html">Services</a>
+          <a href="portfolio.html">Selected Work</a>
+          <a href="about.html">About</a>
+          <a href="booking.html">Booking</a>
+          <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <a class="btn btn-primary nav-cta" href="booking.html">Book a Consultation</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+        <span class="menu-toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+    </div>
+    <nav class="mobile-nav container" id="mobile-menu" aria-label="Mobile primary">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Selected Work</a>
+        <a href="about.html">About</a>
+        <a href="booking.html">Booking</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <a class="btn btn-primary" href="booking.html">Book a Consultation</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="page-hero container page-hero--split">
+      <div>
+        <h1 class="display">Get in Touch.</h1>
+        <p class="body-lg lead">We'd love to hear about your upcoming project or event. Fill out the form below or reach us directly.</p>
+        <div class="meta-block"><span>Email</span><a href="mailto:hello@example.com">hello@example.com</a></div>
+        <div class="meta-block"><span>Service Area</span><p class="subheading mb-0">Your City &amp; Worldwide</p></div>
+        <div class="meta-block"><span>Social</span><p class="subheading mb-0">@example</p></div>
+      </div>
+      <div><img src="assets/images/contact-details.jpg" alt="Warm studio detail with linen and soft light" width="1200" height="900" fetchpriority="high"></div>
+    </section>
+
+    <section class="section container" style="max-width:40rem">
+      <div class="card">
+        <p class="demo-notice">This demonstration form requires a backend. Submissions are validated in the browser only and are not sent to a server.</p>
+        <form class="form" data-contact-form novalidate style="margin-top:1.5rem">
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required placeholder="Jane Doe">
+            <div class="error" aria-live="polite"></div>
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required placeholder="jane@example.com">
+            <div class="error" aria-live="polite"></div>
+          </div>
+          <div class="form-field">
+            <label for="interest">Interest</label>
+            <select id="interest" name="interest">
+              <option value="">Select a Service</option>
+              <option>Editorial Portrait</option>
+              <option>Commercial</option>
+              <option>Other</option>
+            </select>
+            <div class="error" aria-live="polite"></div>
+          </div>
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required placeholder="Tell us about your project..."></textarea>
+            <div class="error" aria-live="polite"></div>
+          </div>
+          <button class="btn btn-dark" type="submit">Send Inquiry</button>
+          <div class="form-status" data-form-status role="status" aria-live="polite"></div>
+        </form>
+      </div>
+      <p style="margin-top:1.5rem"><a class="text-link" href="booking.html">Prefer to book a consultation?</a></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">Lumen Photography</div>
+      <p class="caption mb-0">© 2024 Lumen Photography. Images in this demonstration portfolio were generated using AI.</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Selected Work</a>
+        <a href="about.html">About</a>
+        <a href="booking.html">Booking</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="js/main.js?v=3" defer></script>
+</body>
+</html>

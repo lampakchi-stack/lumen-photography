@@ -1,0 +1,9 @@
+.cursor/
+stitch-source/
+STITCH_SCREEN_MAP.md
+_download_map.json
+_prep_summary.json
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
