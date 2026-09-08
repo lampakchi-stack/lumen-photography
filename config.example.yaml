@@ -1,0 +1,27 @@
+# Copy to config.local.yaml (gitignored). Never put secrets here.
+
+safety:
+  dry_run: true
+  allow_submission: false
+  allow_live_sheet_reads: false
+  data_mode: synthetic
+
+production:
+  source_sheet: "自動填表"
+  # 表單回覆 1 is UPSTREAM_GOOGLE_FORM_RESPONSE — do not read in production.
+
+dh_vcta:
+  form_url: "https://www.rrc.gov.hk/vcta/vcta_tc.html"
+  script_url: "https://www.rrc.gov.hk/vcta/js/vcta.js"
+  submit_endpoint: "send_data.php"
+
+google_sheets:
+  spreadsheet_id: "REPLACE_WITH_ID_AFTER_HUMAN_CONFIRMATION"
+  credentials_path: "private_credentials/credentials.json"
+  token_path: "private_credentials/token.json"
+  scopes:
+    - "https://www.googleapis.com/auth/spreadsheets.readonly"
+
+paths:
+  mapping_csv: "docs/source-to-target-mapping-template.csv"
+  source_contract: "docs/auto-fill-source-contract.md"

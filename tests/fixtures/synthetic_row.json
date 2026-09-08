@@ -1,0 +1,7 @@
+{
+  "record_id": "SYNTH-001",
+  "note": "Synthetic fixture only. Not a real participant. All values are placeholders.",
+  "fields": {
+    "participant_code": "TEST01"
+  }
+}
